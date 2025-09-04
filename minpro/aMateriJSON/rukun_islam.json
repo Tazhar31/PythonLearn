@@ -1,0 +1,12 @@
+{
+    "judul": "Rukun Islam",
+    "jumlah_rukun": 5,
+    "rukun": ["Syahadat", "Shalat", "Zakat", "Puasa", "Haji"],
+    "status_jomblo": true,
+    "status_menikah": false,
+    "ingfo": {
+        "halaman": 1,
+        "rating": 9.89,
+        "category": "islam"
+    }
+}
